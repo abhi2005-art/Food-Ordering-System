@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu · Fresh Fare</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<div class="wrap">
+  <h1 id="name">Loading…</h1>
+  <p id="info"></p>
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="Search this menu" aria-label="Search this menu">
+    <select id="sort" aria-label="Sort">
+      <option value="">Sort: recommended</option><option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option><option value="rating">Rating: high to low</option><option value="new">Newest first</option>
+    </select>
+    <label><input type="checkbox" id="veg"> Veg only</label>
+  </div>
+  <div class="grid" id="list"></div>
+  <p id="empty" hidden>No dishes match.</p>
+</div>
+<dialog id="details"></dialog>
+</main>
+<script src="/js/common.js"></script>
+<script src=/js/restaurant.js></script>
+</body>
+</html>
