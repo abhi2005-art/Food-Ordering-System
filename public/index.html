@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order food online · Fresh Fare</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<section class="hero">
+  <h1>Order your best food anytime</h1>
+  <p><span id="greeting">Hello</span>! Fresh, delicious meals, delivered when you want them.</p>
+  <form class="search" action="/restaurants">
+    <input type="search" name="q" placeholder="Search dishes or restaurants" aria-label="Search dishes or restaurants">
+    <button class="yellow">Search</button>
+  </form>
+</section>
+<div class="wrap">
+  <h2>What are you craving?</h2>
+  <div class="grid">
+    <a class="card" href="/restaurants?category=pizza"><img src="/images/pizza.avif" alt=""><div class="body"><h3>Pizza</h3></div></a>
+    <a class="card" href="/restaurants?category=burger"><img src="/images/burger.avif" alt=""><div class="body"><h3>Burgers</h3></div></a>
+    <a class="card" href="/restaurants?category=icecream"><img src="/images/scoop.avif" alt=""><div class="body"><h3>Ice cream</h3></div></a>
+  </div>
+  <h2>Offers</h2>
+  <div class="slider" id="slider">
+    <img src="/images/slide.avif" alt="Offer: free delivery on cheese burst pizza">
+    <img src="/images/slide1.webp" alt="Offer: super saver restaurants">
+    <img src="/images/slide2.webp" alt="Offer: discounts on hot food ordered online">
+  </div>
+  <h2>Top rated restaurants</h2>
+  <div class="grid" id="featured"></div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src=/js/home.js></script>
+</body>
+</html>

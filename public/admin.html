@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin · Fresh Fare</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<div class="wrap">
+  <h1>Admin dashboard</h1>
+  <p id="stats"></p>
+  <h2>Orders</h2><div class="panel table" id="orders"></div>
+  <h2>Table bookings</h2><div class="panel table" id="bookings"></div>
+  <h2>Messages</h2><div class="panel table" id="messages"></div>
+  <h2>Add a dish</h2>
+  <form class="panel" id="add">
+    <label>Restaurant <select name="restaurant_id" required></select></label>
+    <label>Name <input name="name" required maxlength="80"></label>
+    <label>Description <input name="description" required maxlength="300"></label>
+    <label>Price (₹) <input type="number" name="price" min="1" max="10000" required></label>
+    <label><input type="checkbox" name="veg" checked> Veg</label>
+    <button class="yellow">Add dish</button>
+  </form>
+  <h2>Menu</h2><div class="panel table" id="items"></div>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src=/js/admin.js></script>
+</body>
+</html>

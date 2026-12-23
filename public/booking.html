@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a table · Fresh Fare</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<div class="wrap narrow">
+  <h1>Book a table</h1>
+  <form class="panel" id="form">
+    <label>Restaurant <select name="restaurant_id" required></select></label>
+    <label>Date <input type="date" name="date" required></label>
+    <label>Time (11:00 to 22:30) <input type="time" name="time" min="11:00" max="22:30" required></label>
+    <label>Guests <input type="number" name="guests" min="1" max="12" value="2" required></label>
+    <label>Mobile number <input name="phone" required pattern="[6-9][0-9]{9}" title="10-digit mobile number" inputmode="numeric"></label>
+    <button class="yellow">Book table</button>
+  </form>
+</div>
+</main>
+<script src="/js/common.js"></script>
+<script src=/js/booking.js></script>
+</body>
+</html>
